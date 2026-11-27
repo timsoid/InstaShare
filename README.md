@@ -12,6 +12,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/timsoid/InstaShare/releases/latest/download/InstaShare-1.4.apk"><img src="https://img.shields.io/badge/Download_APK-4CAF50?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" /></a>
+</p>
+
+<p align="center">
   <a href="#english">🇬🇧 English</a> &nbsp;·&nbsp; <a href="#russian">🇷🇺 Русский</a>
 </p>
 
@@ -97,6 +101,23 @@ ff182d5558057a7849cb13c3c308d861bf228f4afafa37e569e50f47f71ee11c
 <a id="russian"></a>
 
 ## 🇷🇺 Русский
+
+<p align="center">
+  <img src="icon.png" width="128" alt="Иконка InstaShare" />
+</p>
+
+<h3 align="center">InstaShare</h3>
+
+<p align="center">
+  <a href="https://github.com/timsoid/InstaShare/releases"><img alt="Версия" src="https://img.shields.io/badge/version-1.4-blue" /></a>
+  <img alt="Платформа" src="https://img.shields.io/badge/Android-8.0%2B-green" />
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.0-blueviolet" />
+  <a href="LICENSE"><img alt="Лицензия" src="https://img.shields.io/github/license/timsoid/InstaShare" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/timsoid/InstaShare/releases/latest/download/InstaShare-1.4.apk"><img src="https://img.shields.io/badge/Скачать_APK-4CAF50?style=for-the-badge&logo=android&logoColor=white" alt="Скачать APK" /></a>
+</p>
 
 InstaShare позволяет делиться видео из Instagram и смотреть их прямо в Telegram.
 Обычную ссылку на Instagram нужно открывать отдельно, а ссылка, которую делает
