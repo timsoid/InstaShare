@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">InstaShare</string>
+
+    <string name="app_description">InstaShare позволяет делиться видео из Instagram и смотреть их прямо в Telegram. Обычную ссылку на Instagram нужно открывать отдельно, а ссылка, которую делает InstaShare, показывает видео прямо в Telegram — и его можно сохранить.</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="domain_label">Домен для замены (вместо instagram.com)</string>
+    <string name="domain_hint">kkclip.com</string>
+    <string name="save">Сохранить</string>
+    <string name="domain_saved">Домен сохранён</string>
+    <string name="domain_empty">Домен не может быть пустым</string>
+    <string name="domain_support_hint">Если текущий домен перестал работать, узнать новый домен можно в чате поддержки Telegram.</string>
+    <string name="support_chat_link">Telegram</string>
+
+    <string name="app_label">Приложение для открытия</string>
+    <string name="choose_app">Выбрать приложение</string>
+    <string name="choose_app_title">Выберите приложение</string>
+    <string name="no_apps_found">Не найдено приложений</string>
+
+    <string name="how_to_title">Как пользоваться</string>
+    <string name="how_to_body">1. Откройте Instagram и выберите видео.\n2. Нажмите «Поделиться» и выберите InstaShare.\n3. Ссылка автоматически изменится и скопируется.\n4. Когда откроется Telegram, выберите чат и вставьте ссылку.\n5. Дождитесь загрузки предпросмотра видео и отправьте сообщение.\n\nЕсли предпросмотр не появляется, это временная нагрузка на сервер. Попробуйте позже. Некоторые посты могут не парситься — это особенности сервиса обработки контента, а не приложения InstaShare.</string>
+
+    <string name="version_format">Версия %1$s</string>
+    <string name="update_checking">Проверка обновлений…</string>
+    <string name="update_latest">У вас последняя версия</string>
+    <string name="update_available">Доступна новая версия %1$s. Открыть на GitHub</string>
+    <string name="update_failed">Не удалось проверить обновления</string>
+
+    <string name="link_copied">Ссылка скопирована</string>
+    <string name="app_not_found">Приложение не найдено</string>
+    <string name="launch_error">Ошибка запуска</string>
+</resources>

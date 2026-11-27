@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">InstaShare</string>
+
+    <string name="app_description">InstaShare lets you share Instagram videos and watch them right in Telegram. A regular Instagram link has to be opened separately, but the link InstaShare creates shows the video directly in Telegram — and you can save it.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="domain_label">Replacement domain (instead of instagram.com)</string>
+    <string name="domain_hint">kkclip.com</string>
+    <string name="save">Save</string>
+    <string name="domain_saved">Domain saved</string>
+    <string name="domain_empty">Domain cannot be empty</string>
+    <string name="domain_support_hint">If the current domain stops working, you can find the new domain in the Telegram support chat.</string>
+    <string name="support_chat_link">Telegram</string>
+
+    <string name="app_label">App to open</string>
+    <string name="choose_app">Choose app</string>
+    <string name="choose_app_title">Choose an app</string>
+    <string name="no_apps_found">No apps found</string>
+
+    <string name="how_to_title">How to use</string>
+    <string name="how_to_body">1. Open Instagram and pick a video.\n2. Tap \"Share\" and choose InstaShare.\n3. The link is rewritten and copied automatically.\n4. When Telegram opens, pick a chat and paste the link.\n5. Wait for the video preview to load and send the message.\n\nIf the preview does not appear, the server is temporarily overloaded. Try again later. Some posts may not parse — this is a limitation of the content processing service, not the InstaShare app.</string>
+
+    <string name="version_format">Version %1$s</string>
+    <string name="update_checking">Checking for updates…</string>
+    <string name="update_latest">You have the latest version</string>
+    <string name="update_available">New version %1$s is available. Open on GitHub</string>
+    <string name="update_failed">Could not check for updates</string>
+
+    <string name="link_copied">Link copied</string>
+    <string name="app_not_found">App not found</string>
+    <string name="launch_error">Launch error</string>
+</resources>
