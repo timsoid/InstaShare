@@ -147,7 +147,7 @@ InstaShare, показывает видео прямо в Telegram — и его
 
 <p align="center">
   <img src="app_ru.png" width="220" alt="Настройки InstaShare (RU)" />
-  <img src="screen_en.png" width="220" alt="Пример поста с видео в Telegram" />
+  <img src="screen_ru.jpg" width="220" alt="Пример поста с видео в Telegram" />
 </p>
 
 ### 📲 Установка
