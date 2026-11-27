@@ -41,6 +41,13 @@ opens the app of your choice (Telegram by default), where you paste the link.
 - ⚙️ Configurable replacement domain and target app
 - 🔄 Update check via GitHub
 
+### 📱 Screenshots
+
+<p align="center">
+  <img src="app_en.png" width="220" alt="InstaShare settings (EN)" />
+  <img src="screen_en.png" width="220" alt="Example post with video in Telegram" />
+</p>
+
 ### 📲 Installation
 
 Download the latest APK from **[Releases](https://github.com/timsoid/InstaShare/releases)**
@@ -135,6 +142,13 @@ InstaShare, показывает видео прямо в Telegram — и его
 - 🚀 Открытие выбранного приложения (по умолчанию Telegram)
 - ⚙️ Настраиваемые домен и приложение для открытия
 - 🔄 Проверка обновлений через GitHub
+
+### 📱 Скриншоты
+
+<p align="center">
+  <img src="app_ru.png" width="220" alt="Настройки InstaShare (RU)" />
+  <img src="screen_en.png" width="220" alt="Пример поста с видео в Telegram" />
+</p>
 
 ### 📲 Установка
 
