@@ -27,7 +27,7 @@
 
 Share Instagram videos and watch them right in Telegram. A regular Instagram link has
 to be opened separately, but the link InstaShare creates shows the video directly in
-Telegram — and you can save it.
+Telegram — and you can save it. The app is free and has no ads.
 
 When you share a link from Instagram, the app rewrites the `instagram.com` domain to a
 preview domain (default `kkclip.com`), copies the rewritten link to the clipboard, and
@@ -124,7 +124,8 @@ ff182d5558057a7849cb13c3c308d861bf228f4afafa37e569e50f47f71ee11c
 
 InstaShare позволяет делиться видео из Instagram и смотреть их прямо в Telegram.
 Обычную ссылку на Instagram нужно открывать отдельно, а ссылка, которую делает
-InstaShare, показывает видео прямо в Telegram — и его можно сохранить.
+InstaShare, показывает видео прямо в Telegram — и его можно сохранить. Приложение
+бесплатное и без рекламы.
 
 Когда вы делитесь ссылкой из Instagram, приложение заменяет домен `instagram.com`
 на домен для предпросмотра (по умолчанию `kkclip.com`), копирует изменённую ссылку
