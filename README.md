@@ -72,10 +72,6 @@ The app uses [Yandex AppMetrica](https://appmetrica.io) and sends anonymized sta
 launches, app version, device model and Android version. The links and text you share are
 **not collected**: the app never sends them anywhere, they are processed only on the device.
 
-Analytics cannot be disabled inside the app. If that matters, build a fork without the
-AppMetrica key (see below: without a key analytics does not start) or block the app's
-network access in system settings.
-
 To check for updates, the app calls the GitHub API (`api.github.com`) when settings are
 opened.
 
@@ -174,10 +170,6 @@ InstaShare, показывает видео прямо в Telegram — и его
 обезличенную статистику: запуски, версию приложения, модель устройства и версию
 Android. Ссылки и текст, которыми вы делитесь, **не собираются**: приложение не
 отправляет их никуда, они обрабатываются только на устройстве.
-
-Отключить аналитику в приложении нельзя. Если это важно, соберите форк без ключа
-AppMetrica (см. ниже: без ключа аналитика не запускается) или запретите
-приложению доступ к сети в настройках системы.
 
 Для проверки обновлений приложение обращается к GitHub API (`api.github.com`)
 при открытии настроек.
