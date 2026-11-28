@@ -67,6 +67,14 @@ android {
     }
 }
 
+tasks.register<Copy>("renameReleaseApk") {
+    dependsOn("assembleRelease")
+    from(layout.buildDirectory.dir("outputs/apk/release"))
+    include("app-release.apk")
+    rename { "InstaShare-${android.defaultConfig.versionName}.apk" }
+    into(layout.buildDirectory.dir("dist"))
+}
+
 dependencies {
     implementation(libs.androidx.core.ktx)
     implementation("io.appmetrica.analytics:analytics:8.0.1")
