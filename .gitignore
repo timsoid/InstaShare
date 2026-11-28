@@ -14,6 +14,9 @@ keystore.properties
 *.jks
 *.keystore
 
+# Local agent notes (not for GitHub)
+AGENTS.md
+
 # Build artifacts
 /app/release/
 *.apk
